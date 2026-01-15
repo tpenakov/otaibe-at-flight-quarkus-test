@@ -8,7 +8,7 @@
     <version>1.0-SNAPSHOT</version>
     <properties>
         <quarkus.version>0.22.0</quarkus.version>
-        <vertx.version>3.8.2</vertx.version>
+        <vertx.version>4.5.24</vertx.version>
         <surefire-plugin.version>2.22.0</surefire-plugin.version>
         <maven.compiler.target>1.8</maven.compiler.target>
         <maven.compiler.source>1.8</maven.compiler.source>
